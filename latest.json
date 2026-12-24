@@ -2,14 +2,11 @@
   "schemaVersion": 1,
   "releases": [
     {
-      "devices": [
-        "replace_with_device_codename"
-      ],
-      "versionCode": 251226,
-      "versionName": "24.12.26",
-      "title": "Доступна новая версия TURBO PLUS",
-      "message": "Вышло новое обновление TURBO PLUS. Нажмите, чтобы открыть страницу обновления.",
-      "url": "https://t.me/TURBOromMiui"
+      "versionCode": 20261225,
+      "versionName": "2026.12.25",
+      "title": "Доступна новая версия TURBO OS PLUS",
+      "message": "Вышло обновление TURBO OS PLUS. Откройте страницу загрузки и список изменений.",
+      "url": "https://turboos.ru"
     }
   ]
 }
