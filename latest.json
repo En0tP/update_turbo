@@ -1,9 +1,9 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "releases": [
     {
-      "versionCode": 20261225,
-      "versionName": "2026.12.26",
+      "versionCode": 20261227,
+      "versionName": "2026.12.27",
       "title": "Доступна новая версия TURBO PLUS",
       "message": "Вышло обновление TURBO PLUS. Откройте страницу загрузки и список изменений.",
       "url": "https://t.me/TURBOromMiui"
